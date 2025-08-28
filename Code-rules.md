@@ -37,9 +37,6 @@
 - Write in English  
 - Clearly state what was done and where
 
-**Example:**
-![image](https://github.com/user-attachments/assets/35404d2e-d888-4021-9023-d7fcfd723e00)
-
 ---
 
 ## 🚀 Pull Request Guidelines
